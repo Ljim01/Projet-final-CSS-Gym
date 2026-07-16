@@ -1,0 +1,151 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+body{
+    margin: 0;
+    background-image: url(https://uploads.lebonbon.fr/source/2025/february/49526/salle-sport-paris-episod_1_2000.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+
+/* Identite de L'Entreprise */
+header{
+    position: fixed;
+    background-color:  rgb(85, 2, 37);
+    width: 100%;
+    text-align: center;
+    top: 0;
+    /* flex-wrap: wrap; */
+    z-index: 5;
+}
+
+header h1{
+    color: #faf9f8;
+    text-transform: uppercase;
+    font-size: 2rem;
+    font-weight: bold;
+    display: inline-block;
+    border-radius: 10px;
+}
+
+/* Salutation */
+.hero{
+    width: 100%;
+    height: 100%;
+    top: 30%;
+    justify-content: center;
+    background-image: url("https://bananafit.fr/app/uploads/2024/05/seance-decouverte.jpg");
+    background-size: cover;
+    background-attachment: fixed;
+    flex-wrap: wrap;
+}
+
+.hero img{
+    position: absolute;
+    left: 65%;
+    top: 30%;
+    bottom: 300%;
+    width: 400px;
+    border-radius: 50%;
+    background-color: rgb(85, 2, 37);
+    background-position: center;
+    border-top-right-radius: 0px;
+}
+
+.hero h2{
+    font-size: 2.9rem;
+    text-transform: uppercase;
+    position: absolute;
+    left: 5%;
+    top: 35%;
+    padding: 30px;
+    color: #f77104;
+}
+
+.hero span{
+    color: rgb(252, 251, 250);
+}
+
+/* La Barre de Navigation */
+nav{
+    position: sticky;
+    top: 75px;
+    background-color: rgb(27, 3, 133);
+    font-family: Arial, Helvetica, sans-serif;
+    flex-wrap: wrap;
+    z-index: 5;
+}
+
+nav ul{
+    display: flex;
+    justify-content: space-evenly;
+    /* flex: 1; */
+    list-style-type: none;
+    padding: 5px;   
+    top: 10px;
+    margin: 10px;
+    /* gap: 10px; */
+}
+
+nav ul li a{
+    text-decoration: none;
+    font-size: 1.3rem;
+    color: aliceblue;
+}
+
+.navbar a:hover{
+    color: #f77104;
+}
+
+
+.pied-page p{
+    color: #faf9f8;
+    text-align: center;
+}
+
+.pied-page a:hover{
+    color: #f77104;
+    text-decoration: none;
+}
+
+/* Sa se pou telefon */
+@media(max-width: 768px){
+
+    header{
+        width: 100%;
+        align-items: center;
+    }
+    .navbar{
+        flex-direction: column;
+        gap: 10px;
+        padding: 10px;
+        width: 100%;
+        align-content: center;
+    }
+
+    .navbar ul{
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+}
+
+.hero{
+    /* height: 70vh;
+    padding: 20px; */
+    width: 100%;
+    align-content: center;
+    font-size: 10px;
+    margin: 30px;
+ /* flex-direction: column; */
+}
+
+.hero img{
+    width: 50%;
+    padding: 20px;
+    gap: 20px;
+
+}
+}
+
